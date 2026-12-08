@@ -2,8 +2,10 @@
 
 VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Misura la **velocità di esecuzione** degli esercizi (Velocity Based Training) e invia i dati via Bluetooth a un'app che li analizza ripetizione per ripetizione.
 
-![Scheda VECTA: lato componenti e lato inferiore](docs/vecta_pcb.png)
-<sub>La scheda VECTA v1 (Ø 84 mm) vista dai due lati, generata dai file Gerber di produzione. In alto a sinistra il modulo ESP32-C3 con l'area dell'antenna libera dal rame.</sub>
+<p align="center">
+  <img src="docs/foto_vecta_custodia.jpg" width="70%" alt="Scheda VECTA montata nel guscio posteriore della custodia">
+</p>
+<p align="center"><sub>Il prototipo: scheda VECTA v1 assemblata e montata nel guscio della custodia stampata in 3D</sub></p>
 
 > **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice e la revisione della scheda. Ideazione, scelte tecniche, ordine al produttore e test del prototipo sono stati curati da me.
 
@@ -12,7 +14,16 @@ VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Mis
 - ✅ Primo prototipo con moduli pronti (ESP32 + accelerometro) funzionante e collegato all'app via Bluetooth
 - ✅ Scheda personalizzata ad anello progettata in KiCad, prodotta e assemblata da un servizio online: sensore e LED funzionanti
 - ✅ Firmware modulare per la scheda finale: stima della velocità con filtro di orientamento e rilevamento automatico delle ripetizioni
-- 🔄 Batteria e custodia da integrare, app da aggiornare al nuovo protocollo Bluetooth
+- ✅ Prima versione della custodia stampata in 3D, con la scheda montata nel guscio
+- 🔄 Batteria da integrare, app da aggiornare al nuovo protocollo Bluetooth
+
+## Foto del prototipo
+
+<p align="center">
+  <img src="docs/foto_vecta_scheda.jpg" width="58%" alt="Scheda VECTA assemblata, lato componenti">
+  <img src="docs/foto_vecta_componenti.jpg" width="23.5%" alt="Guscio frontale, guscio posteriore e scheda">
+</p>
+<p align="center"><sub>A sinistra la scheda assemblata: modulo ESP32-C3 in alto a sinistra, USB-C in basso, connettore della batteria a destra. A destra i tre pezzi: guscio frontale, guscio posteriore e scheda.</sub></p>
 
 ## Hardware
 
@@ -24,6 +35,10 @@ VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Mis
 | Feedback | LED RGB WS2812B-2020 |
 | PCB | 2 strati, ad anello Ø 84 mm, foro centrale per bilanciere olimpico |
 | Custodia | stampata in 3D, 100 mm, anello traslucido per la luce del LED, guarnizioni in TPU nel foro |
+
+Il progetto della scheda visto dai due lati, ricostruito dai file Gerber di produzione:
+
+![Scheda VECTA: lato componenti e lato inferiore](docs/vecta_pcb.png)
 
 ## Custodia
 

@@ -36,7 +36,7 @@ firmware/                    firmware dell'ESP32, test della scheda e firmware d
 
 ## App
 
-L'app di analisi (Next.js, MediaPipe Pose) è nel repository [powerlift-ai](https://github.com/flaviovisconti/powerlift-ai): calcola la velocità per ripetizione dai dati del sensore e analizza i video di squat e stacco (traiettoria del bilanciere, profondità dello squat, fatica per ripetizione, stima del massimale).
+L'app di analisi (Next.js, MediaPipe Pose) è nel repository [vecta-app](https://github.com/flaviovisconti/vecta-app): riceve i dati del sensore via Bluetooth e analizza i video di squat e stacco (profondità dello squat, velocità e fatica per ripetizione).
 
 ## Cosa ho imparato
 

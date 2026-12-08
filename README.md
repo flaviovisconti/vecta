@@ -4,13 +4,14 @@ VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Mis
 
 ![Custodia di VECTA: sezione e misure](3d/vecta_custodia_anteprima.png)
 
-> **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice e la revisione della scheda. Ideazione, scelte tecniche, ordine al produttore, assemblaggio e test del prototipo sono stati curati da me.
+> **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice e la revisione della scheda. Ideazione, scelte tecniche, ordine al produttore e test del prototipo sono stati curati da me.
 
 ## Stato
 
 - ✅ Primo prototipo con moduli pronti (ESP32 + accelerometro) funzionante e collegato all'app via Bluetooth
-- ✅ Scheda personalizzata ad anello progettata in KiCad, prodotta e assemblata da JLCPCB: sensore e LED funzionanti
-- 🔄 Firmware modulare in riscrittura, batteria e custodia da integrare
+- ✅ Scheda personalizzata ad anello progettata in KiCad, prodotta e assemblata da un servizio online: sensore e LED funzionanti
+- ✅ Firmware modulare per la scheda finale: stima della velocità con filtro di orientamento e rilevamento automatico delle ripetizioni
+- 🔄 Batteria e custodia da integrare, app da aggiornare al nuovo protocollo Bluetooth
 
 ## Hardware
 
@@ -30,7 +31,7 @@ vecta_v1.kicad_pro/sch/pcb   progetto KiCad 10: schema elettrico e PCB
 vecta_v1.step                modello 3D della scheda
 produzione/                  Gerber, forature, distinta componenti (BOM) e posizionamento (CPL) per l'assemblaggio
 3d/                          file STL della custodia da stampare in 3D e immagine con sezione e misure
-firmware/                    codice per l'ESP32
+firmware/                    firmware dell'ESP32, test della scheda e firmware del primo prototipo
 ```
 
 ## App
@@ -39,4 +40,4 @@ L'app di analisi (Next.js, MediaPipe Pose) è nel repository [powerlift-ai](http
 
 ## Cosa ho imparato
 
-Progettazione di uno schema elettrico e di una PCB, preparazione dei file per la produzione e ordine a un produttore, comunicazione I2C e Bluetooth LE, elaborazione dei dati di un sensore inerziale, modellazione 3D di una custodia.
+Progettazione di uno schema elettrico e di una PCB, programmazione di un microcontrollore in C++ con FreeRTOS, preparazione dei file per la produzione e ordine a un produttore, comunicazione I2C e Bluetooth LE, elaborazione dei dati di un sensore inerziale, modellazione 3D di una custodia.

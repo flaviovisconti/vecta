@@ -7,7 +7,7 @@ VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Mis
 </p>
 <p align="center"><sub>Il prototipo: scheda VECTA v1 assemblata e montata nel guscio della custodia stampata in 3D</sub></p>
 
-> **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice e la revisione della scheda. Ideazione, scelte tecniche, ordine al produttore e test del prototipo sono stati curati da me.
+> **Come è stato realizzato:** lo schema e il disegno della scheda in KiCad e il firmware sono stati realizzati in gran parte con strumenti di AI generativa (Claude), che hanno anche proposto molte delle soluzioni tecniche. Il mio ruolo è stato avere l'idea, decidere cosa doveva fare il dispositivo, guidare lo sviluppo passo per passo, ordinare la scheda al produttore, stampare la custodia e provare il prototipo. Le mie competenze di elettronica e programmazione sono ancora di base: sto usando questo progetto anche per studiarle.
 
 ## Stato
 
@@ -60,7 +60,3 @@ firmware/                    firmware dell'ESP32, test della scheda e firmware d
 ## App
 
 L'app di analisi (Next.js, MediaPipe Pose) è nel repository [vecta-app](https://github.com/flaviovisconti/vecta-app): riceve i dati del sensore via Bluetooth e analizza i video di squat e stacco (profondità dello squat, velocità e fatica per ripetizione).
-
-## Cosa ho imparato
-
-Progettazione di uno schema elettrico e di una PCB, programmazione di un microcontrollore in C++ con FreeRTOS, preparazione dei file per la produzione e ordine a un produttore, comunicazione I2C e Bluetooth LE, elaborazione dei dati di un sensore inerziale, modellazione 3D di una custodia.

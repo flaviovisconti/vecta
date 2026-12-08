@@ -2,7 +2,8 @@
 
 VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Misura la **velocità di esecuzione** degli esercizi (Velocity Based Training) e invia i dati via Bluetooth a un'app che li analizza ripetizione per ripetizione.
 
-![Custodia di VECTA: sezione e misure](3d/vecta_custodia_anteprima.png)
+![Scheda VECTA: lato componenti e lato inferiore](docs/vecta_pcb.png)
+<sub>La scheda VECTA v1 (Ø 84 mm) vista dai due lati, generata dai file Gerber di produzione. In alto a sinistra il modulo ESP32-C3 con l'area dell'antenna libera dal rame.</sub>
 
 > **Nota sullo sviluppo:** progetto realizzato con il supporto di strumenti di AI generativa (es. Claude) per la scrittura del codice e la revisione della scheda. Ideazione, scelte tecniche, ordine al produttore e test del prototipo sono stati curati da me.
 
@@ -24,6 +25,12 @@ VECTA è un dispositivo ad anello da montare sul bilanciere come fermadisco. Mis
 | PCB | 2 strati, ad anello Ø 84 mm, foro centrale per bilanciere olimpico |
 | Custodia | stampata in 3D, 100 mm, anello traslucido per la luce del LED, guarnizioni in TPU nel foro |
 
+## Custodia
+
+Custodia stampata in 3D: guscio a 16 facce da 100 mm, anello traslucido che diffonde la luce del LED e guarnizioni in TPU che aderiscono al bilanciere.
+
+![Custodia di VECTA: sezione e misure](3d/vecta_custodia_anteprima.png)
+
 ## Contenuto del repository
 
 ```
@@ -31,6 +38,7 @@ vecta_v1.kicad_pro/sch/pcb   progetto KiCad 10: schema elettrico e PCB
 vecta_v1.step                modello 3D della scheda
 produzione/                  Gerber, forature, distinta componenti (BOM) e posizionamento (CPL) per l'assemblaggio
 3d/                          file STL della custodia da stampare in 3D e immagine con sezione e misure
+docs/                        immagini per il README
 firmware/                    firmware dell'ESP32, test della scheda e firmware del primo prototipo
 ```
 

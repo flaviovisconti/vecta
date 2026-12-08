@@ -1,0 +1,28 @@
+# Materiale personale non da pubblicare
+_archivio/
+
+# KiCad: file locali, backup e cronologia
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+~*.lck
+\#auto_saved_files\#
+_autosave-*
+*.bak
+
+# Autorouter (Freerouting)
+*.dsn
+*.ses
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copie e versioni superate
+vecta_v1_copia.*
+DRC.rpt
+3d/vecta_anello_traslucido.stl
+3d/vecta_anello_traslucido_filo_v2.stl
